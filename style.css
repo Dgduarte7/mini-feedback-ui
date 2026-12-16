@@ -1,9 +1,15 @@
+/*
+ * Feedback UI — estilos
+ * Tela de avaliação de atendimento: o usuário escolhe uma nota e recebe uma mensagem de agradecimento.
+ */
+
 @import url('https://fonts.googleapis.com/css?family=Montserrat&display=swap');
 
 * {
   box-sizing: border-box;
 }
 
+/* Fundo creme com o painel centralizado */
 body {
   background-color: #fef9f2;
   font-family: 'Montserrat', sans-serif;
@@ -15,6 +21,7 @@ body {
   margin: 0;
 }
 
+/* Cartão branco com sombra que envolve tudo */
 .panel-container {
   background-color: #fff;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
@@ -45,6 +52,7 @@ body {
   margin: 10px 5px;
 }
 
+/* Nota em foco ou selecionada ganha uma sombra */
 .rating:hover,
 .rating.active {
   border-radius: 4px;
@@ -66,6 +74,7 @@ body {
   color: #111;
 }
 
+/* Botão de envio */
 .btn {
   background-color: #302d2b;
   color: #fff;
@@ -83,6 +92,7 @@ body {
   transform: scale(0.98);
 }
 
+/* Coração da tela de agradecimento */
 .fa-heart {
   color: red;
   font-size: 30px;
